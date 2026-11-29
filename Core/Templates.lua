@@ -405,7 +405,7 @@ local function Main(m)
         if who then return Fill("LF_GUILD_WHO", { who = who }) end
         return Fill("LF_GUILD", {})
     end
-    if t.lfw or (m.artisans[1] and m.work) then
+    if m.artisans[1] and (t.lfw or m.work) then -- "LFW" sin artesano no dice quién
         return Fill("CRAFTER_LFW", { artisan = ArtisanText(m, true) }), "crafter"
     end
     if m.artisans[1] and (asking or t.anyone) then
