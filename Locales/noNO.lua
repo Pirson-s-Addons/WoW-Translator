@@ -167,3 +167,8 @@ L["TT_SELECT"] = "Merker hele lenken så du kan kopiere den med Ctrl+C. WoW lar 
 L["UI_RESET"] = "Gjenopprett standardverdier"
 L["TT_RESET"] = "Setter alle innstillinger tilbake slik de var: kategorier, utvidelser, chattekanaler, farge, målspråk og listen over ignorerte ord."
 L["RESET_CONFIRM"] = "Gjenopprette alle innstillingene i WoW Translator til standardverdiene?\n\nDette tømmer også listen over ignorerte ord. Grensesnittet lastes inn på nytt."
+
+L["UI_AUTOCOMPLETE"] = " Fullfør på engelsk mens du skriver"
+L["TT_AUTOCOMPLETE"] = "Når du skriver ; og noen bokstaver i chatteboksen (;takk), vises en liste med samsvarende ord og fraser på målspråket ditt sammen med den engelske versjonen. Tab skriver den engelske, piltastene velger en annen, eller klikk på den. Ingenting sendes: du trykker Enter."
+L["AC_HEADER"] = "Treff for %s"
+L["AC_HINT"] = "Tab: skriv på engelsk"

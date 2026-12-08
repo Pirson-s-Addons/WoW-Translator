@@ -34,6 +34,7 @@ WoW Translator lee los mensajes que llegan al chat y añade junto a cada términ
 - Elige qué canales de chat se traducen: decir, gritar, emociones, canales globales, susurros, Battle.net, hermandad, grupo, banda, instancia, campo de batalla y comunidades.
 - Lista de palabras ignoradas que nunca se traducen.
 - `/wt en` convierte un texto escrito en tu idioma de destino a los términos de WoW en inglés y lo deja en la caja de chat para que lo revises y lo envíes tú.
+- Autocompletar en inglés: escribe `;` y unas letras en la caja del chat y elige un término o una frase entera de la lista; Tab escribe su versión en inglés (nunca envía nada).
 - Beta: también reconoce jerga de WoW escrita en coreano y chino simplificado (desactivado por defecto).
 - Botón en el minimapa y panel de opciones traducido a 20 idiomas.
 

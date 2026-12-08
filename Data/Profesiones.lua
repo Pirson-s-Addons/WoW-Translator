@@ -460,5 +460,29 @@ addonTable.ProfesionesDict = {
         thTH = "การปฐมพยาบาล",
         viVN = "Sơ cứu",
         csCZ = "První pomoc", nlNL = "First Aid", roRO = "First Aid", huHU = "First Aid", elGR = "First Aid", ukUA = "First Aid", daDK = "First Aid", fiFI = "First Aid", skSK = "First Aid", bgBG = "First Aid", hrHR = "First Aid", srRS = "First Aid", slSI = "First Aid", ltLT = "First Aid", lvLV = "First Aid", etEE = "First Aid", idID = "First Aid", msMY = "First Aid", faIR = "First Aid", heIL = "First Aid", bnBD = "First Aid", urPK = "First Aid", taIN = "First Aid", teIN = "First Aid"
-    }
+    },
+    ["skillup"] = {
+        esES = "Subida de habilidad", esMX = "Subida de habilidad", enUS = "Skill-up", deDE = "Fertigkeitsanstieg", frFR = "Gain de compétence", itIT = "Aumento di abilità", koKR = "숙련도 상승", ptBR = "Aumento de habilidade", ruRU = "Повышение навыка", zhCN = "技能提升", zhTW = "技能提升", plPL = "Podniesienie umiejętności", svSE = "Färdighetsökning", noNO = "Ferdighetsøkning", trTR = "Beceri artışı", jaJP = "スキル上げ", arSA = "رفع المهارة", hiIN = "स्किल अप", thTH = "เพิ่มสกิล", viVN = "Tăng kỹ năng", csCZ = "Zvýšení dovednosti",
+        nlNL = "Skill-up", roRO = "Skill-up", huHU = "Skill-up", elGR = "Skill-up", ukUA = "Skill-up", daDK = "Skill-up", fiFI = "Skill-up", skSK = "Skill-up", bgBG = "Skill-up", hrHR = "Skill-up", srRS = "Skill-up", slSI = "Skill-up", ltLT = "Skill-up", lvLV = "Skill-up", etEE = "Skill-up", idID = "Skill-up", msMY = "Skill-up", faIR = "Skill-up", heIL = "Skill-up", bnBD = "Skill-up", urPK = "Skill-up", taIN = "Skill-up", teIN = "Skill-up"
+    },
+    ["profs"] = {
+        esES = "Profesiones", esMX = "Profesiones", enUS = "Professions", deDE = "Berufe", frFR = "Métiers", itIT = "Professioni", koKR = "전문 기술", ptBR = "Profissões", ruRU = "Профессии", zhCN = "专业技能", zhTW = "專業技能", plPL = "Profesje", svSE = "Yrken", noNO = "Yrker", trTR = "Meslekler", jaJP = "専門技能", arSA = "المهن", hiIN = "पेशे", thTH = "อาชีพ", viVN = "Nghề", csCZ = "Profese",
+        nlNL = "Professions", roRO = "Professions", huHU = "Professions", elGR = "Professions", ukUA = "Professions", daDK = "Professions", fiFI = "Professions", skSK = "Professions", bgBG = "Professions", hrHR = "Professions", srRS = "Professions", slSI = "Professions", ltLT = "Professions", lvLV = "Professions", etEE = "Professions", idID = "Professions", msMY = "Professions", faIR = "Professions", heIL = "Professions", bnBD = "Professions", urPK = "Professions", taIN = "Professions", teIN = "Professions"
+    },
+    ["prof"] = {
+        esES = "Profesiones", esMX = "Profesiones", enUS = "Professions", deDE = "Berufe", frFR = "Métiers", itIT = "Professioni", koKR = "전문 기술", ptBR = "Profissões", ruRU = "Профессии", zhCN = "专业技能", zhTW = "專業技能", plPL = "Profesje", svSE = "Yrken", noNO = "Yrker", trTR = "Meslekler", jaJP = "専門技能", arSA = "المهن", hiIN = "पेशे", thTH = "อาชีพ", viVN = "Nghề", csCZ = "Profese",
+        nlNL = "Professions", roRO = "Professions", huHU = "Professions", elGR = "Professions", ukUA = "Professions", daDK = "Professions", fiFI = "Professions", skSK = "Professions", bgBG = "Professions", hrHR = "Professions", srRS = "Professions", slSI = "Professions", ltLT = "Professions", lvLV = "Professions", etEE = "Professions", idID = "Professions", msMY = "Professions", faIR = "Professions", heIL = "Professions", bnBD = "Professions", urPK = "Professions", taIN = "Professions", teIN = "Professions"
+    },
+    ["flask"] = {
+        esES = "Frasco", esMX = "Frasco", enUS = "Flask", deDE = "Fläschchen", frFR = "Flacon", itIT = "Fiala", koKR = "영약", ptBR = "Frasco", ruRU = "Настой", zhCN = "合剂", zhTW = "精煉", plPL = "Flakon", svSE = "Flaska", noNO = "Flaske", trTR = "Şişe", jaJP = "フラスコ", arSA = "قارورة", hiIN = "फ्लास्क", thTH = "ฟลาสก์", viVN = "Bình thuốc", csCZ = "Lahvička",
+        nlNL = "Flask", roRO = "Flask", huHU = "Flask", elGR = "Flask", ukUA = "Flask", daDK = "Flask", fiFI = "Flask", skSK = "Flask", bgBG = "Flask", hrHR = "Flask", srRS = "Flask", slSI = "Flask", ltLT = "Flask", lvLV = "Flask", etEE = "Flask", idID = "Flask", msMY = "Flask", faIR = "Flask", heIL = "Flask", bnBD = "Flask", urPK = "Flask", taIN = "Flask", teIN = "Flask"
+    },
+    ["flasks"] = {
+        esES = "Frasco", esMX = "Frasco", enUS = "Flask", deDE = "Fläschchen", frFR = "Flacon", itIT = "Fiala", koKR = "영약", ptBR = "Frasco", ruRU = "Настой", zhCN = "合剂", zhTW = "精煉", plPL = "Flakon", svSE = "Flaska", noNO = "Flaske", trTR = "Şişe", jaJP = "フラスコ", arSA = "قارورة", hiIN = "फ्लास्क", thTH = "ฟลาสก์", viVN = "Bình thuốc", csCZ = "Lahvička",
+        nlNL = "Flask", roRO = "Flask", huHU = "Flask", elGR = "Flask", ukUA = "Flask", daDK = "Flask", fiFI = "Flask", skSK = "Flask", bgBG = "Flask", hrHR = "Flask", srRS = "Flask", slSI = "Flask", ltLT = "Flask", lvLV = "Flask", etEE = "Flask", idID = "Flask", msMY = "Flask", faIR = "Flask", heIL = "Flask", bnBD = "Flask", urPK = "Flask", taIN = "Flask", teIN = "Flask"
+    },
+    ["pots"] = {
+        esES = "Pociones", esMX = "Pociones", enUS = "Potions", deDE = "Tränke", frFR = "Potions", itIT = "Pozioni", koKR = "물약", ptBR = "Poções", ruRU = "Зелья", zhCN = "药水", zhTW = "藥水", plPL = "Mikstury", svSE = "Drycker", noNO = "Drikker", trTR = "İksirler", jaJP = "ポーション", arSA = "جرعات", hiIN = "औषधियाँ", thTH = "ยา", viVN = "Thuốc", csCZ = "Lektvary",
+        nlNL = "Potions", roRO = "Potions", huHU = "Potions", elGR = "Potions", ukUA = "Potions", daDK = "Potions", fiFI = "Potions", skSK = "Potions", bgBG = "Potions", hrHR = "Potions", srRS = "Potions", slSI = "Potions", ltLT = "Potions", lvLV = "Potions", etEE = "Potions", idID = "Potions", msMY = "Potions", faIR = "Potions", heIL = "Potions", bnBD = "Potions", urPK = "Potions", taIN = "Potions", teIN = "Potions"
+    },
 }

@@ -149,7 +149,17 @@ local function BuildTranslationSection(panel, y)
     end)
     AddTooltip(minimap, L["TT_MINIMAP"])
 
-    return y - 100
+    -- ";gra" en la caja del chat: lista con su inglés (Modules/Autocomplete.lua)
+    local autocomplete = CreateFrame("CheckButton", "WT_AutocompleteCB", panel, "InterfaceOptionsCheckButtonTemplate")
+    autocomplete:SetPoint("TOPLEFT", MARGIN_X, y - 90)
+    _G[autocomplete:GetName() .. "Text"]:SetText(L["UI_AUTOCOMPLETE"])
+    autocomplete:SetChecked(WoWTranslatorDB.settings.autocomplete)
+    autocomplete:SetScript("OnClick", function(self)
+        WoWTranslatorDB.settings.autocomplete = self:GetChecked() and true or false
+    end)
+    AddTooltip(autocomplete, L["TT_AUTOCOMPLETE"])
+
+    return y - 130
 end
 
 local function BuildColorSection(panel, y)

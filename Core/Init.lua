@@ -38,6 +38,7 @@ local DEFAULT_SETTINGS = {
     -- Jerga en otros idiomas (Data/Origen/): apagada hasta que el jugador la pida.
     srcEnUS = true, -- el diccionario principal: la jerga en inglés
     templates = true, -- frase completa debajo del mensaje (Core/Templates.lua)
+    autocomplete = true, -- lista al escribir ";gra" en el chat (Modules/Autocomplete.lua)
     srcKoKR = false,
     srcZhCN = false,
 }
@@ -99,6 +100,7 @@ loader:SetScript("OnEvent", function()
     addonTable.InstallChatFilter()
     addonTable.RegisterSlashCommands()
     addonTable.CreateMinimapButton()
+    pcall(addonTable.InitAutocomplete) -- si un cliente antiguo no tiene algo, el resto sigue
     addonTable.CreateConfigUI()
 
     addonTable.Print(L["CHAT_LOADED"] or "Loaded.")

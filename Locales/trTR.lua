@@ -168,3 +168,8 @@ L["TT_SELECT"] = "Bağlantının tamamını seçer, böylece Ctrl+C ile kopyalay
 L["UI_RESET"] = "Varsayılan değerler"
 L["TT_RESET"] = "Bütün ayarları geldiği hâle döndürür: kategoriler, genişleme paketleri, sohbet kanalları, renk, hedef dil ve yok sayılan kelimeler listesi."
 L["RESET_CONFIRM"] = "WoW Translator'ın bütün ayarları varsayılan değerlerine döndürülsün mü?\n\nBu ayrıca yok sayılan kelimeler listesini de boşaltır. Arayüz yeniden yüklenecek."
+
+L["UI_AUTOCOMPLETE"] = " Yazarken İngilizce tamamla"
+L["TT_AUTOCOMPLETE"] = "Sohbet kutusuna ; ve birkaç harf yazdığında (;teşekkür), hedef dilindeki eşleşen terim ve cümlelerin listesi İngilizce karşılıklarıyla birlikte çıkar. Tab İngilizcesini yazar, ok tuşları başka birini seçer ya da üzerine tıkla. Hiçbir şey gönderilmez: Enter'a sen basarsın."
+L["AC_HEADER"] = "%s için eşleşmeler"
+L["AC_HINT"] = "Tab: İngilizce yaz"

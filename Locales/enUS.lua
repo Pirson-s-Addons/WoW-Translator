@@ -176,3 +176,8 @@ L["TT_SELECT"] = "Selects the whole link so you can copy it with Ctrl+C. WoW doe
 L["UI_RESET"] = "Restore defaults"
 L["TT_RESET"] = "Puts every setting back the way it came: categories, expansions, chat channels, colour, target language and the ignored words list."
 L["RESET_CONFIRM"] = "Restore every WoW Translator setting to its default value?\n\nThis also clears your ignored words list. The interface will be reloaded."
+
+L["UI_AUTOCOMPLETE"] = " Autocomplete in English while typing"
+L["TT_AUTOCOMPLETE"] = "While you type ; and some letters in the chat box (;thanks), a list of matching terms and phrases in your target language shows up with their English version. Tab writes the English one, the arrow keys pick another, or click it. Nothing is sent: you press Enter."
+L["AC_HEADER"] = "Matches for %s"
+L["AC_HINT"] = "Tab: write in English"

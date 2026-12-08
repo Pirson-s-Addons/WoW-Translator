@@ -27,9 +27,9 @@ add("trig", "lfw", "lfw")
 add("trig", "anyone", "anyone", "any", "anybody", "someone")
 
 -- Roles (el valor es la clave de forma en Data/Plantillas/<idioma>.lua)
-add("role", "tank", "tank", "tanks", "tnk", "tnak", "tanker", "tankk")
-add("role", "healer", "heal", "heals", "healer", "healers", "heler", "healr", "healz", "healers", "heals", "healar", "hlr")
-add("role", "dps", "dps", "dd", "dsp", "rdps", "mdps", "damage", "dpser", "dpss")
+add("role", "tank", "tank", "tanks", "tnk", "tnak", "tanker", "tankk", "tanq")
+add("role", "healer", "heal", "heals", "healer", "healers", "heler", "healr", "healz", "healers", "heals", "healar", "hlr", "heeler")
+add("role", "dps", "dps", "dd", "dsp", "rdps", "mdps", "damage", "dpser", "dpss", "deeps")
 add("all", true, "all")
 
 -- Artesanos
@@ -42,6 +42,9 @@ add("artisan", "leatherworker", "lw", "leatherworker", "leatherworking")
 add("artisan", "engineer", "engi", "engineer", "engineering", "eng")
 add("artisan", "scribe", "scribe", "insc", "inscriptionist", "inscription")
 add("artisan", "cook", "cook", "cooking")
+add("artisan", "miner", "miner", "miners")
+add("artisan", "skinner", "skinner", "skinners")
+add("artisan", "herbalist", "herbalist", "herbalists")
 
 -- Servicios
 add("svc", "boost", "boost", "boosts", "boosting", "run", "runs", "carry", "carries")
@@ -109,4 +112,95 @@ addonTable.TplFixed = {
     { "^brb (%d+) ?min$", "F_BRB_MIN" }, { "^brb (%d+) ?mins$", "F_BRB_MIN" }, { "^brb (%d+) ?m$", "F_BRB_MIN" },
     { "^wait$", "F_WAIT" }, { "^1 sec$", "F_WAIT" }, { "^sec$", "F_WAIT" }, { "^wait pl[sz]$", "F_WAIT" },
     { "^1 min$", "F_WAIT" },
+    { "^ty all$", "F_THANKS" },
+    { "^thanks all$", "F_THANKS" },
+    { "^thx all$", "F_THANKS" },
+    { "^ty everyone$", "F_THANKS" },
+    { "^ty guys$", "F_THANKS" },
+    { "^ty for the group$", "F_THANKS" },
+    { "^ty for the run$", "F_THANKS" },
+    { "^ty for the help$", "F_THANKS" },
+    { "^ty for the invite$", "F_THANKS" },
+    { "^thanks for the group$", "F_THANKS" },
+    { "^thanks for the run$", "F_THANKS" },
+    { "^thanks for the help$", "F_THANKS" },
+    { "^thanks for the invite$", "F_THANKS" },
+    { "^gg all$", "F_GOODBYE" },
+    { "^gg wp$", "F_GOODBYE" },
+    { "^ggwp$", "F_GOODBYE" },
+    { "^gg guys$", "F_GOODBYE" },
+    { "^gg everyone$", "F_GOODBYE" },
+    { "^brb$", "F_BRB" },
+    { "^bbl$", "F_BRB" },
+    { "^bbs$", "F_BRB" },
+    { "^afk brb$", "F_BRB" },
+    { "^summon pl[sz]$", "F_SUMMON_ME" },
+    { "^sum pl[sz]$", "F_SUMMON_ME" },
+    { "^summ pl[sz]$", "F_SUMMON_ME" },
+    { "^summon me$", "F_SUMMON_ME" },
+    { "^summon me pl[sz]$", "F_SUMMON_ME" },
+    { "^need summon$", "F_SUMMON_ME" },
+    { "^msos$", "F_LOOT" },
+    { "^ms over os$", "F_LOOT" },
+    { "^pass$", "F_LOOT_PASS" },
+    { "^i pass$", "F_LOOT_PASS" },
+    { "^gtg$", "F_LEAVE" },
+    { "^g2g$", "F_LEAVE" },
+    { "^leaving$", "F_LEAVE" },
+    { "^have to go$", "F_LEAVE" },
+    { "^i have to go$", "F_LEAVE" },
+    { "^wipe$", "F_WIPE" },
+    { "^wiped$", "F_WIPE" },
+    { "^we wiped$", "F_WIPE" },
+    { "^sry$", "F_SORRY" },
+    { "^sorry$", "F_SORRY" },
+    { "^soz$", "F_SORRY" },
+    { "^my bad$", "F_SORRY" },
+    { "^sry all$", "F_SORRY" },
+    { "^sorry all$", "F_SORRY" },
+    { "^np$", "F_NOTHING" },
+    { "^no problem$", "F_NOTHING" },
+    { "^no worries$", "F_NOTHING" },
+    { "^hi$", "F_HELLO" },
+    { "^hello$", "F_HELLO" },
+    { "^hey$", "F_HELLO" },
+    { "^hi all$", "F_HELLO" },
+    { "^hello all$", "F_HELLO" },
+    { "^hey all$", "F_HELLO" },
+    { "^hi guys$", "F_HELLO" },
+    { "^hi everyone$", "F_HELLO" },
+    { "^hello everyone$", "F_HELLO" },
+    { "^o$", "F_HELLO" },
+    { "^x for raid$", "F_FORM_RAID" },
+    { "^%+ for raid$", "F_FORM_RAID" },
+    { "^1 for raid$", "F_FORM_RAID" },
+    { "^x for run$", "F_FORM_RAID" },
+    { "^%+ for run$", "F_FORM_RAID" },
+    { "^heal pl[sz]$", "F_NEED_HEAL" },
+    { "^heals pl[sz]$", "F_NEED_HEAL" },
+    { "^heal me$", "F_NEED_HEAL" },
+    { "^heal me pl[sz]$", "F_NEED_HEAL" },
+    { "^follow me$", "F_FOLLOW_ME" },
+    { "^follow$", "F_FOLLOW_ME" },
+    { "^follow pl[sz]$", "F_FOLLOW_ME" },
+    { "^stop$", "F_STOP" },
+    { "^hold$", "F_STOP" },
+    { "^hold on$", "F_STOP" },
+    { "^dont pull$", "F_STOP" },
+    { "^dont pull yet$", "F_STOP" },
+    { "^relog$", "F_RELOG" },
+    { "^relogging$", "F_RELOG" },
+    { "^brb relog$", "F_RELOG" },
+    { "^relog pl[sz]$", "F_RELOG" },
+}
+
+-- Frases con un hueco de texto libre ({n}): solo se prueban si el mensaje no encaja en ninguna plantilla.
+addonTable.TplFixedText = {
+    { "^where is (.+)$", "F_WHERE_IS", true },
+    { "^wheres (.+)$", "F_WHERE_IS", true },
+    { "^how to get to (.+)$", "F_HOW_GET", true },
+    { "^how do i get to (.+)$", "F_HOW_GET", true },
+    { "^anyone for (.+)$", "F_ANY_X", true },
+    { "^anyone doing (.+)$", "F_ANY_X", true },
+    { "^anyone up for (.+)$", "F_ANY_X", true },
 }

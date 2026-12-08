@@ -169,3 +169,8 @@ L["TT_SELECT"] = "Seleziona tutto il collegamento così puoi copiarlo con Ctrl+C
 L["UI_RESET"] = "Valori predefiniti"
 L["TT_RESET"] = "Riporta tutte le impostazioni a come erano: categorie, espansioni, canali di chat, colore, lingua di destinazione ed elenco delle parole ignorate."
 L["RESET_CONFIRM"] = "Riportare tutte le impostazioni di WoW Translator ai valori predefiniti?\n\nQuesto svuota anche il tuo elenco di parole ignorate. L'interfaccia verrà ricaricata."
+
+L["UI_AUTOCOMPLETE"] = " Completamento in inglese durante la scrittura"
+L["TT_AUTOCOMPLETE"] = "Mentre scrivi ; e qualche lettera nella casella della chat (;grazie), compare un elenco di termini e frasi della tua lingua di destinazione con la loro versione inglese. Tab scrive quella inglese, le frecce ne scelgono un'altra, oppure fai clic. Non viene inviato nulla: premi tu Invio."
+L["AC_HEADER"] = "Risultati per %s"
+L["AC_HINT"] = "Tab: scrivi in inglese"

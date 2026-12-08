@@ -11,8 +11,8 @@ addonTable = addonTable or WoWTranslatorNS -- clientes < 3.0 no pasan argumentos
 -- Diseño y catálogo: _project/docs/WoWTranslator/plantillas.md.
 
 local ipairs, pairs, tonumber, type = ipairs, pairs, tonumber, type
-local string_find, string_gmatch, string_gsub, string_lower, string_match, string_upper =
-    string.find, string.gmatch, string.gsub, string.lower, string.match, string.upper
+local string_find, string_gmatch, string_gsub, string_lower, string_match, string_sub, string_upper =
+    string.find, string.gmatch, string.gsub, string.lower, string.match, string.sub, string.upper
 local table_concat, table_sort = table.concat, table.sort
 
 -- Cuánto del mensaje tiene que entender para atreverse con la frase.
@@ -464,14 +464,30 @@ local function Capitalize(s)
     return (string_gsub(s, "^%l", string_upper))
 end
 
-local function Fixed(text)
+local function Normalize(text)
     local norm = string_lower(text)
     norm = string_gsub(norm, "[^%w%s%+]", "")
     norm = string_gsub(string_gsub(norm, "%s+", " "), "^ ", "")
-    norm = string_gsub(norm, " $", "")
+    return (string_gsub(norm, " $", ""))
+end
+
+local function Fixed(text)
+    local norm = Normalize(text)
     for _, rule in ipairs(addonTable.TplFixed) do
         local n = string_match(norm, rule[1])
         if n then return Fill(rule[2], { n = n }) end
+    end
+end
+
+-- "where is X": el hueco {n} lleva el texto tal como lo escribió el jugador.
+local function FixedText(text)
+    local norm = Normalize(text)
+    for _, rule in ipairs(addonTable.TplFixedText) do
+        local n = string_match(norm, rule[1])
+        if n then
+            local from = string_find(string_lower(text), n, 1, true)
+            return Fill(rule[2], { n = from and string_sub(text, from, from + #n - 1) or n })
+        end
     end
 end
 
@@ -489,9 +505,12 @@ function addonTable.TemplateSentence(text)
     end
 
     local m = Read(text)
-    if not m then return end
-    local sentence, kind = Main(m)
-    if not sentence then return end
+    local sentence, kind
+    if m then sentence, kind = Main(m) end
+    if not sentence then
+        if string_find(text, "|H", 1, true) == nil then return FixedText(text) end
+        return
+    end
     local parts = { Capitalize(sentence) }
     for _, extra in ipairs(Extras(m, kind)) do parts[#parts + 1] = extra end
     return table_concat(parts, P.JOIN or " ") -- chino y japonés no separan frases con espacio

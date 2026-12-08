@@ -167,3 +167,8 @@ L["TT_SELECT"] = "Označí celý odkaz, abys ho mohl zkopírovat pomocí Ctrl+C.
 L["UI_RESET"] = "Výchozí hodnoty"
 L["TT_RESET"] = "Vrátí všechna nastavení do původního stavu: kategorie, datadisky, kanály chatu, barvu, cílový jazyk a seznam ignorovaných slov."
 L["RESET_CONFIRM"] = "Vrátit všechna nastavení WoW Translator na výchozí hodnoty?\n\nTím se vyprázdní i tvůj seznam ignorovaných slov. Rozhraní se znovu načte."
+
+L["UI_AUTOCOMPLETE"] = " Doplňovat anglicky při psaní"
+L["TT_AUTOCOMPLETE"] = "Když do pole chatu napíšeš ; a pár písmen (;díky), objeví se seznam odpovídajících výrazů a vět v cílovém jazyce s jejich anglickou verzí. Tab napíše anglickou, šipky vyberou jinou, nebo na ni klikni. Nic se neodesílá: Enter mačkáš ty."
+L["AC_HEADER"] = "Výsledky pro %s"
+L["AC_HINT"] = "Tab: napsat anglicky"

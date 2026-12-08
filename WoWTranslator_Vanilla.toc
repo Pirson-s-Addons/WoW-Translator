@@ -1,6 +1,6 @@
 ## Interface: 11500, 11501, 11502, 11503, 11504, 11505, 11506, 11507, 11508, 11509
 ## Author: Pirson
-## Version: 2.19
+## Version: 2.20
 ## IconTexture: Interface\AddOns\WoWTranslator\img\logo_wt
 ## Title: |cffd597ffWoW Translator|r
 
@@ -202,6 +202,7 @@ Core\Outgoing.lua
 Modules\ChatFilter.lua
 Modules\MinimapButton.lua
 Modules\SlashCommands.lua
+Modules\Autocomplete.lua
 
 # Interfaz
 UI\Widgets.lua

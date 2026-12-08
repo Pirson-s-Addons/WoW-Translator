@@ -34,6 +34,7 @@ WoW Translator reads incoming chat messages and adds the meaning of WoW jargon n
 - Pick which chat channels are translated: say, yell, emote, global channels, whispers, Battle.net, guild, party, raid, instance, battleground and communities.
 - Ignore list for words you never want translated.
 - `/wt en` turns text written in your target language back into English WoW terms and leaves it in the chat box for you to review and send.
+- Autocomplete in English: type `;` and a few letters in the chat box and pick a term or a whole phrase from the list; Tab writes its English version (it never sends anything).
 - Beta: also recognises WoW slang written in Korean and Simplified Chinese (off by default).
 - Minimap button and options panel translated into 20 languages.
 

@@ -168,3 +168,8 @@ L["TT_SELECT"] = "Chọn toàn bộ liên kết để bạn sao chép bằng Ctr
 L["UI_RESET"] = "Giá trị mặc định"
 L["TT_RESET"] = "Đưa toàn bộ thiết lập về như ban đầu: danh mục, bản mở rộng, kênh trò chuyện, màu, ngôn ngữ đích và danh sách từ bị bỏ qua."
 L["RESET_CONFIRM"] = "Đưa toàn bộ thiết lập của WoW Translator về giá trị mặc định?\n\nViệc này cũng xóa danh sách từ bị bỏ qua của bạn. Giao diện sẽ được tải lại."
+
+L["UI_AUTOCOMPLETE"] = " Tự hoàn thành bằng tiếng Anh khi gõ"
+L["TT_AUTOCOMPLETE"] = "Khi bạn gõ ; và vài chữ cái trong ô chat (;cảm ơn), một danh sách các từ và câu khớp trong ngôn ngữ đích sẽ hiện ra kèm bản tiếng Anh. Tab viết bản tiếng Anh, phím mũi tên chọn mục khác, hoặc nhấp vào. Không có gì được gửi: bạn tự nhấn Enter."
+L["AC_HEADER"] = "Kết quả cho %s"
+L["AC_HINT"] = "Tab: viết bằng tiếng Anh"

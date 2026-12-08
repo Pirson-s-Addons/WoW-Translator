@@ -168,3 +168,8 @@ L["TT_SELECT"] = "Seleciona o link inteiro para você copiar com Ctrl+C. O WoW n
 L["UI_RESET"] = "Valores padrão"
 L["TT_RESET"] = "Devolve todas as configurações ao estado original: categorias, expansões, canais de bate-papo, cor, idioma de destino e a lista de palavras ignoradas."
 L["RESET_CONFIRM"] = "Devolver todas as configurações do WoW Translator aos valores padrão?\n\nIsso também limpa sua lista de palavras ignoradas. A interface será recarregada."
+
+L["UI_AUTOCOMPLETE"] = " Completar em inglês ao digitar"
+L["TT_AUTOCOMPLETE"] = "Enquanto você digita ; e algumas letras na caixa do bate-papo (;obrigado), aparece uma lista de termos e frases do seu idioma de destino com a versão em inglês. Tab escreve a inglesa, as setas escolhem outra, ou clique nela. Nada é enviado: você aperta Enter."
+L["AC_HEADER"] = "Resultados para %s"
+L["AC_HINT"] = "Tab: escrever em inglês"

@@ -843,4 +843,168 @@ addonTable.GruposDict = {
         esES = "Piedra de encuentro", esMX = "Piedra de encuentro", enUS = "Meeting stone", deDE = "Versammlungsstein", frFR = "Pierre de rencontre", itIT = "Pietra dell'incontro", koKR = "만남의 돌", ptBR = "Pedra de Encontro", ruRU = "Камень встреч", zhCN = "集合石", zhTW = "集合石", plPL = "Kamień spotkań", svSE = "Meeting stone", noNO = "Meeting stone", trTR = "Buluşma taşı", jaJP = "集会石", arSA = "حجر اللقاء", hiIN = "मीटिंग स्टोन", thTH = "หินนัดพบ", viVN = "Đá hội ngộ", csCZ = "Meeting stone",
         nlNL = "Meeting stone", roRO = "Meeting stone", huHU = "Meeting stone", elGR = "Meeting stone", ukUA = "Meeting stone", daDK = "Meeting stone", fiFI = "Meeting stone", skSK = "Meeting stone", bgBG = "Meeting stone", hrHR = "Meeting stone", srRS = "Meeting stone", slSI = "Meeting stone", ltLT = "Meeting stone", lvLV = "Meeting stone", etEE = "Meeting stone", idID = "Meeting stone", msMY = "Meeting stone", faIR = "Meeting stone", heIL = "Meeting stone", bnBD = "Meeting stone", urPK = "Meeting stone", taIN = "Meeting stone", teIN = "Meeting stone"
     },
+    ["lv"] = {
+        esES = "Nivel",
+        esMX = "Nivel",
+        enUS = "Level",
+        deDE = "Stufe",
+        frFR = "Niveau",
+        itIT = "Livello",
+        koKR = "레벨",
+        ptBR = "Nível",
+        ruRU = "Лвл",
+        zhCN = "等级",
+        zhTW = "等級",
+        plPL = "Poziom (lvl)",
+        svSE = "Nivå",
+        noNO = "Nivå",
+        trTR = "Seviye",
+        jaJP = "レベル",
+        arSA = "مستوى",
+        hiIN = "स्तर",
+        thTH = "เลเวล",
+        viVN = "Cấp độ",
+        csCZ = "Úroveň", nlNL = "Level", roRO = "Level", huHU = "Level", elGR = "Level", ukUA = "Level", daDK = "Level", fiFI = "Level", skSK = "Level", bgBG = "Level", hrHR = "Level", srRS = "Level", slSI = "Level", ltLT = "Level", lvLV = "Level", etEE = "Level", idID = "Level", msMY = "Level", faIR = "Level", heIL = "Level", bnBD = "Level", urPK = "Level", taIN = "Level", teIN = "Level"
+    },
+    ["lvs"] = {
+        esES = "Nivel",
+        esMX = "Nivel",
+        enUS = "Level",
+        deDE = "Stufe",
+        frFR = "Niveau",
+        itIT = "Livello",
+        koKR = "레벨",
+        ptBR = "Nível",
+        ruRU = "Лвл",
+        zhCN = "等级",
+        zhTW = "等級",
+        plPL = "Poziom (lvl)",
+        svSE = "Nivå",
+        noNO = "Nivå",
+        trTR = "Seviye",
+        jaJP = "レベル",
+        arSA = "مستوى",
+        hiIN = "स्तर",
+        thTH = "เลเวล",
+        viVN = "Cấp độ",
+        csCZ = "Úroveň", nlNL = "Level", roRO = "Level", huHU = "Level", elGR = "Level", ukUA = "Level", daDK = "Level", fiFI = "Level", skSK = "Level", bgBG = "Level", hrHR = "Level", srRS = "Level", slSI = "Level", ltLT = "Level", lvLV = "Level", etEE = "Level", idID = "Level", msMY = "Level", faIR = "Level", heIL = "Level", bnBD = "Level", urPK = "Level", taIN = "Level", teIN = "Level"
+    },
+    ["lvls"] = {
+        esES = "Nivel",
+        esMX = "Nivel",
+        enUS = "Level",
+        deDE = "Stufe",
+        frFR = "Niveau",
+        itIT = "Livello",
+        koKR = "레벨",
+        ptBR = "Nível",
+        ruRU = "Лвл",
+        zhCN = "等级",
+        zhTW = "等級",
+        plPL = "Poziom (lvl)",
+        svSE = "Nivå",
+        noNO = "Nivå",
+        trTR = "Seviye",
+        jaJP = "レベル",
+        arSA = "مستوى",
+        hiIN = "स्तर",
+        thTH = "เลเวล",
+        viVN = "Cấp độ",
+        csCZ = "Úroveň", nlNL = "Level", roRO = "Level", huHU = "Level", elGR = "Level", ukUA = "Level", daDK = "Level", fiFI = "Level", skSK = "Level", bgBG = "Level", hrHR = "Level", srRS = "Level", slSI = "Level", ltLT = "Level", lvLV = "Level", etEE = "Level", idID = "Level", msMY = "Level", faIR = "Level", heIL = "Level", bnBD = "Level", urPK = "Level", taIN = "Level", teIN = "Level"
+    },
+    ["lfd"] = {
+        esES = "Buscador de mazmorras", esMX = "Buscador de mazmorras", enUS = "Dungeon Finder", deDE = "Dungeonfinder", frFR = "Recherche de donjon", itIT = "Ricerca dungeon", koKR = "던전 찾기", ptBR = "Localizador de Masmorras", ruRU = "Поиск подземелий", zhCN = "地下城查找器", zhTW = "地城搜尋器", plPL = "Szukacz lochów", svSE = "Dungeonsökaren", noNO = "Dungeonsøker", trTR = "Zindan Bulucu", jaJP = "ダンジョンファインダー", arSA = "باحث الأبراج", hiIN = "डंजन फाइंडर", thTH = "ตัวค้นหาดันเจี้ยน", viVN = "Công cụ tìm hầm ngục", csCZ = "Hledač dungeonů",
+        nlNL = "Dungeon Finder", roRO = "Dungeon Finder", huHU = "Dungeon Finder", elGR = "Dungeon Finder", ukUA = "Dungeon Finder", daDK = "Dungeon Finder", fiFI = "Dungeon Finder", skSK = "Dungeon Finder", bgBG = "Dungeon Finder", hrHR = "Dungeon Finder", srRS = "Dungeon Finder", slSI = "Dungeon Finder", ltLT = "Dungeon Finder", lvLV = "Dungeon Finder", etEE = "Dungeon Finder", idID = "Dungeon Finder", msMY = "Dungeon Finder", faIR = "Dungeon Finder", heIL = "Dungeon Finder", bnBD = "Dungeon Finder", urPK = "Dungeon Finder", taIN = "Dungeon Finder", teIN = "Dungeon Finder"
+    },
+    ["dg"] = {
+        esES = "Mazmorra", esMX = "Mazmorra", enUS = "Dungeon", deDE = "Dungeon", frFR = "Donjon", itIT = "Dungeon", koKR = "던전", ptBR = "Masmorra", ruRU = "Подземелье", zhCN = "地下城", zhTW = "地城", plPL = "Loch", svSE = "Dungeon", noNO = "Dungeon", trTR = "Zindan", jaJP = "ダンジョン", arSA = "زنزانة", hiIN = "डंजन", thTH = "ดันเจี้ยน", viVN = "Hầm ngục", csCZ = "Dungeon",
+        nlNL = "Dungeon", roRO = "Dungeon", huHU = "Dungeon", elGR = "Dungeon", ukUA = "Dungeon", daDK = "Dungeon", fiFI = "Dungeon", skSK = "Dungeon", bgBG = "Dungeon", hrHR = "Dungeon", srRS = "Dungeon", slSI = "Dungeon", ltLT = "Dungeon", lvLV = "Dungeon", etEE = "Dungeon", idID = "Dungeon", msMY = "Dungeon", faIR = "Dungeon", heIL = "Dungeon", bnBD = "Dungeon", urPK = "Dungeon", taIN = "Dungeon", teIN = "Dungeon"
+    },
+    ["dung"] = {
+        esES = "Mazmorra", esMX = "Mazmorra", enUS = "Dungeon", deDE = "Dungeon", frFR = "Donjon", itIT = "Dungeon", koKR = "던전", ptBR = "Masmorra", ruRU = "Подземелье", zhCN = "地下城", zhTW = "地城", plPL = "Loch", svSE = "Dungeon", noNO = "Dungeon", trTR = "Zindan", jaJP = "ダンジョン", arSA = "زنزانة", hiIN = "डंजन", thTH = "ดันเจี้ยน", viVN = "Hầm ngục", csCZ = "Dungeon",
+        nlNL = "Dungeon", roRO = "Dungeon", huHU = "Dungeon", elGR = "Dungeon", ukUA = "Dungeon", daDK = "Dungeon", fiFI = "Dungeon", skSK = "Dungeon", bgBG = "Dungeon", hrHR = "Dungeon", srRS = "Dungeon", slSI = "Dungeon", ltLT = "Dungeon", lvLV = "Dungeon", etEE = "Dungeon", idID = "Dungeon", msMY = "Dungeon", faIR = "Dungeon", heIL = "Dungeon", bnBD = "Dungeon", urPK = "Dungeon", taIN = "Dungeon", teIN = "Dungeon"
+    },
+    ["inst"] = {
+        esES = "Instancia", esMX = "Instancia", enUS = "Instance", deDE = "Instanz", frFR = "Instance", itIT = "Istanza", koKR = "인스턴스", ptBR = "Instância", ruRU = "Инстанс", zhCN = "副本", zhTW = "副本", plPL = "Instancja", svSE = "Instans", noNO = "Instans", trTR = "Instance", jaJP = "インスタンス", arSA = "نسخة", hiIN = "इंस्टेंस", thTH = "อินสแตนซ์", viVN = "Phó bản", csCZ = "Instance",
+        nlNL = "Instance", roRO = "Instance", huHU = "Instance", elGR = "Instance", ukUA = "Instance", daDK = "Instance", fiFI = "Instance", skSK = "Instance", bgBG = "Instance", hrHR = "Instance", srRS = "Instance", slSI = "Instance", ltLT = "Instance", lvLV = "Instance", etEE = "Instance", idID = "Instance", msMY = "Instance", faIR = "Instance", heIL = "Instance", bnBD = "Instance", urPK = "Instance", taIN = "Instance", teIN = "Instance"
+    },
+    ["mt"] = {
+        esES = "Tanque principal", esMX = "Tanque principal", enUS = "Main tank", deDE = "Maintank", frFR = "Tank principal", itIT = "Main tank", koKR = "메인 탱커", ptBR = "Tanque principal", ruRU = "Основной танк", zhCN = "主坦克", zhTW = "主坦克", plPL = "Główny tank", svSE = "Huvudtank", noNO = "Hovedtank", trTR = "Ana tank", jaJP = "メインタンク", arSA = "الدبابة الرئيسية", hiIN = "मुख्य टैंक", thTH = "แทงค์หลัก", viVN = "Tank chính", csCZ = "Hlavní tank",
+        nlNL = "Main tank", roRO = "Main tank", huHU = "Main tank", elGR = "Main tank", ukUA = "Main tank", daDK = "Main tank", fiFI = "Main tank", skSK = "Main tank", bgBG = "Main tank", hrHR = "Main tank", srRS = "Main tank", slSI = "Main tank", ltLT = "Main tank", lvLV = "Main tank", etEE = "Main tank", idID = "Main tank", msMY = "Main tank", faIR = "Main tank", heIL = "Main tank", bnBD = "Main tank", urPK = "Main tank", taIN = "Main tank", teIN = "Main tank"
+    },
+    ["otank"] = {
+        esES = "Tanque secundario", esMX = "Tanque secundario", enUS = "Off-tank", deDE = "Offtank", frFR = "Tank secondaire", itIT = "Off-tank", koKR = "보조 탱커", ptBR = "Tanque secundário", ruRU = "Второй танк", zhCN = "副坦克", zhTW = "副坦克", plPL = "Off-tank", svSE = "Offtank", noNO = "Offtank", trTR = "Yardımcı tank", jaJP = "サブタンク", arSA = "الدبابة الثانوية", hiIN = "सहायक टैंक", thTH = "แทงค์รอง", viVN = "Tank phụ", csCZ = "Vedlejší tank",
+        nlNL = "Off-tank", roRO = "Off-tank", huHU = "Off-tank", elGR = "Off-tank", ukUA = "Off-tank", daDK = "Off-tank", fiFI = "Off-tank", skSK = "Off-tank", bgBG = "Off-tank", hrHR = "Off-tank", srRS = "Off-tank", slSI = "Off-tank", ltLT = "Off-tank", lvLV = "Off-tank", etEE = "Off-tank", idID = "Off-tank", msMY = "Off-tank", faIR = "Off-tank", heIL = "Off-tank", bnBD = "Off-tank", urPK = "Off-tank", taIN = "Off-tank", teIN = "Off-tank"
+    },
+    ["offtank"] = {
+        esES = "Tanque secundario", esMX = "Tanque secundario", enUS = "Off-tank", deDE = "Offtank", frFR = "Tank secondaire", itIT = "Off-tank", koKR = "보조 탱커", ptBR = "Tanque secundário", ruRU = "Второй танк", zhCN = "副坦克", zhTW = "副坦克", plPL = "Off-tank", svSE = "Offtank", noNO = "Offtank", trTR = "Yardımcı tank", jaJP = "サブタンク", arSA = "الدبابة الثانوية", hiIN = "सहायक टैंक", thTH = "แทงค์รอง", viVN = "Tank phụ", csCZ = "Vedlejší tank",
+        nlNL = "Off-tank", roRO = "Off-tank", huHU = "Off-tank", elGR = "Off-tank", ukUA = "Off-tank", daDK = "Off-tank", fiFI = "Off-tank", skSK = "Off-tank", bgBG = "Off-tank", hrHR = "Off-tank", srRS = "Off-tank", slSI = "Off-tank", ltLT = "Off-tank", lvLV = "Off-tank", etEE = "Off-tank", idID = "Off-tank", msMY = "Off-tank", faIR = "Off-tank", heIL = "Off-tank", bnBD = "Off-tank", urPK = "Off-tank", taIN = "Off-tank", teIN = "Off-tank"
+    },
+    ["lockout"] = {
+        esES = "Bloqueo de banda", esMX = "Bloqueo de banda", enUS = "Lockout", deDE = "Sperre", frFR = "Verrouillage", itIT = "Blocco", koKR = "귀속", ptBR = "Bloqueio", ruRU = "Блокировка", zhCN = "锁定", zhTW = "鎖定", plPL = "Blokada", svSE = "Lås", noNO = "Lås", trTR = "Kilit", jaJP = "ロックアウト", arSA = "إغلاق", hiIN = "लॉकआउट", thTH = "ล็อกเอาท์", viVN = "Khóa", csCZ = "Zámek",
+        nlNL = "Lockout", roRO = "Lockout", huHU = "Lockout", elGR = "Lockout", ukUA = "Lockout", daDK = "Lockout", fiFI = "Lockout", skSK = "Lockout", bgBG = "Lockout", hrHR = "Lockout", srRS = "Lockout", slSI = "Lockout", ltLT = "Lockout", lvLV = "Lockout", etEE = "Lockout", idID = "Lockout", msMY = "Lockout", faIR = "Lockout", heIL = "Lockout", bnBD = "Lockout", urPK = "Lockout", taIN = "Lockout", teIN = "Lockout"
+    },
+    ["sr"] = {
+        esES = "Reserva", esMX = "Reserva", enUS = "Soft reserve", deDE = "Soft Reserve", frFR = "Réservation", itIT = "Soft reserve", koKR = "예약", ptBR = "Reserva", ruRU = "Резерв", zhCN = "软预留", zhTW = "軟預留", plPL = "Rezerwacja", svSE = "Mjuk reservation", noNO = "Myk reservasjon", trTR = "Rezerv", jaJP = "ソフトリザーブ", arSA = "حجز", hiIN = "आरक्षण", thTH = "จอง", viVN = "Đặt trước", csCZ = "Rezervace",
+        nlNL = "Soft reserve", roRO = "Soft reserve", huHU = "Soft reserve", elGR = "Soft reserve", ukUA = "Soft reserve", daDK = "Soft reserve", fiFI = "Soft reserve", skSK = "Soft reserve", bgBG = "Soft reserve", hrHR = "Soft reserve", srRS = "Soft reserve", slSI = "Soft reserve", ltLT = "Soft reserve", lvLV = "Soft reserve", etEE = "Soft reserve", idID = "Soft reserve", msMY = "Soft reserve", faIR = "Soft reserve", heIL = "Soft reserve", bnBD = "Soft reserve", urPK = "Soft reserve", taIN = "Soft reserve", teIN = "Soft reserve"
+    },
+    ["prio"] = {
+        esES = "Prioridad", esMX = "Prioridad", enUS = "Priority", deDE = "Priorität", frFR = "Priorité", itIT = "Priorità", koKR = "우선순위", ptBR = "Prioridade", ruRU = "Приоритет", zhCN = "优先", zhTW = "優先", plPL = "Priorytet", svSE = "Prioritet", noNO = "Prioritet", trTR = "Öncelik", jaJP = "優先", arSA = "أولوية", hiIN = "प्राथमिकता", thTH = "ลำดับความสำคัญ", viVN = "Ưu tiên", csCZ = "Priorita",
+        nlNL = "Priority", roRO = "Priority", huHU = "Priority", elGR = "Priority", ukUA = "Priority", daDK = "Priority", fiFI = "Priority", skSK = "Priority", bgBG = "Priority", hrHR = "Priority", srRS = "Priority", slSI = "Priority", ltLT = "Priority", lvLV = "Priority", etEE = "Priority", idID = "Priority", msMY = "Priority", faIR = "Priority", heIL = "Priority", bnBD = "Priority", urPK = "Priority", taIN = "Priority", teIN = "Priority"
+    },
+    ["nbg"] = {
+        esES = "Necesidad antes que codicia", esMX = "Necesidad antes que codicia", enUS = "Need before greed", deDE = "Bedarf vor Gier", frFR = "Besoin avant cupidité", itIT = "Bisogno prima di cupidigia", koKR = "필요 우선", ptBR = "Necessidade antes de ganância", ruRU = "Нужно перед жадностью", zhCN = "需求优先", zhTW = "需求優先", plPL = "Potrzeba przed chciwością", svSE = "Behov före girighet", noNO = "Behov før grådighet", trTR = "İhtiyaç açgözlülükten önce", jaJP = "必要優先", arSA = "الحاجة قبل الطمع", hiIN = "ज़रूरत पहले", thTH = "จำเป็นก่อนโลภ", viVN = "Cần trước tham", csCZ = "Potřeba před chamtivostí",
+        nlNL = "Need before greed", roRO = "Need before greed", huHU = "Need before greed", elGR = "Need before greed", ukUA = "Need before greed", daDK = "Need before greed", fiFI = "Need before greed", skSK = "Need before greed", bgBG = "Need before greed", hrHR = "Need before greed", srRS = "Need before greed", slSI = "Need before greed", ltLT = "Need before greed", lvLV = "Need before greed", etEE = "Need before greed", idID = "Need before greed", msMY = "Need before greed", faIR = "Need before greed", heIL = "Need before greed", bnBD = "Need before greed", urPK = "Need before greed", taIN = "Need before greed", teIN = "Need before greed"
+    },
+    ["dkp"] = {
+        esES = "Puntos de banda (DKP)", esMX = "Puntos de banda (DKP)", enUS = "Dragon Kill Points", deDE = "Drachentöter-Punkte", frFR = "Points de tueur de dragons", itIT = "Punti uccisione drago", koKR = "드래곤 킬 포인트", ptBR = "Pontos de morte de dragão", ruRU = "Очки за убийство дракона", zhCN = "屠龙点数", zhTW = "屠龍點數", plPL = "Punkty za zabicie smoka", svSE = "Drakdödarpoäng", noNO = "Drapsdrakepoeng", trTR = "Ejderha öldürme puanı", jaJP = "ドラゴンキルポイント", arSA = "نقاط قتل التنين", hiIN = "ड्रैगन किल पॉइंट्स", thTH = "แต้มสังหารมังกร", viVN = "Điểm diệt rồng", csCZ = "Body za zabití draka",
+        nlNL = "Dragon Kill Points", roRO = "Dragon Kill Points", huHU = "Dragon Kill Points", elGR = "Dragon Kill Points", ukUA = "Dragon Kill Points", daDK = "Dragon Kill Points", fiFI = "Dragon Kill Points", skSK = "Dragon Kill Points", bgBG = "Dragon Kill Points", hrHR = "Dragon Kill Points", srRS = "Dragon Kill Points", slSI = "Dragon Kill Points", ltLT = "Dragon Kill Points", lvLV = "Dragon Kill Points", etEE = "Dragon Kill Points", idID = "Dragon Kill Points", msMY = "Dragon Kill Points", faIR = "Dragon Kill Points", heIL = "Dragon Kill Points", bnBD = "Dragon Kill Points", urPK = "Dragon Kill Points", taIN = "Dragon Kill Points", teIN = "Dragon Kill Points"
+    },
+    ["powerlevel"] = {
+        esES = "Subir de nivel rápido", esMX = "Subir de nivel rápido", enUS = "Powerleveling", deDE = "Powerleveln", frFR = "Gros bill", itIT = "Power leveling", koKR = "렙업 대행", ptBR = "Power leveling", ruRU = "Прокачка", zhCN = "代练升级", zhTW = "代練升級", plPL = "Szybkie levelowanie", svSE = "Powerleveling", noNO = "Powerleveling", trTR = "Hızlı seviye atlatma", jaJP = "パワーレベリング", arSA = "رفع المستوى بسرعة", hiIN = "पावर लेवलिंग", thTH = "พาเพาเวอร์เลเวล", viVN = "Cày level thuê", csCZ = "Powerleveling",
+        nlNL = "Powerleveling", roRO = "Powerleveling", huHU = "Powerleveling", elGR = "Powerleveling", ukUA = "Powerleveling", daDK = "Powerleveling", fiFI = "Powerleveling", skSK = "Powerleveling", bgBG = "Powerleveling", hrHR = "Powerleveling", srRS = "Powerleveling", slSI = "Powerleveling", ltLT = "Powerleveling", lvLV = "Powerleveling", etEE = "Powerleveling", idID = "Powerleveling", msMY = "Powerleveling", faIR = "Powerleveling", heIL = "Powerleveling", bnBD = "Powerleveling", urPK = "Powerleveling", taIN = "Powerleveling", teIN = "Powerleveling"
+    },
+    ["powerleveling"] = {
+        esES = "Subir de nivel rápido", esMX = "Subir de nivel rápido", enUS = "Powerleveling", deDE = "Powerleveln", frFR = "Gros bill", itIT = "Power leveling", koKR = "렙업 대행", ptBR = "Power leveling", ruRU = "Прокачка", zhCN = "代练升级", zhTW = "代練升級", plPL = "Szybkie levelowanie", svSE = "Powerleveling", noNO = "Powerleveling", trTR = "Hızlı seviye atlatma", jaJP = "パワーレベリング", arSA = "رفع المستوى بسرعة", hiIN = "पावर लेवलिंग", thTH = "พาเพาเวอร์เลเวล", viVN = "Cày level thuê", csCZ = "Powerleveling",
+        nlNL = "Powerleveling", roRO = "Powerleveling", huHU = "Powerleveling", elGR = "Powerleveling", ukUA = "Powerleveling", daDK = "Powerleveling", fiFI = "Powerleveling", skSK = "Powerleveling", bgBG = "Powerleveling", hrHR = "Powerleveling", srRS = "Powerleveling", slSI = "Powerleveling", ltLT = "Powerleveling", lvLV = "Powerleveling", etEE = "Powerleveling", idID = "Powerleveling", msMY = "Powerleveling", faIR = "Powerleveling", heIL = "Powerleveling", bnBD = "Powerleveling", urPK = "Powerleveling", taIN = "Powerleveling", teIN = "Powerleveling"
+    },
+    ["tyrannical"] = {
+        esES = "Tiránico", esMX = "Tiránico", enUS = "Tyrannical", deDE = "Tyrannisch", frFR = "Tyrannique", itIT = "Tirannico", koKR = "폭군", ptBR = "Tirânico", ruRU = "Тиранический", zhCN = "残暴", zhTW = "暴君", plPL = "Tyrański", svSE = "Tyrannisk", noNO = "Tyrannisk", trTR = "Zalim", jaJP = "圧政", arSA = "طاغٍ", hiIN = "अत्याचारी", thTH = "ทรราช", viVN = "Chuyên chế", csCZ = "Tyranský",
+        nlNL = "Tyrannical", roRO = "Tyrannical", huHU = "Tyrannical", elGR = "Tyrannical", ukUA = "Tyrannical", daDK = "Tyrannical", fiFI = "Tyrannical", skSK = "Tyrannical", bgBG = "Tyrannical", hrHR = "Tyrannical", srRS = "Tyrannical", slSI = "Tyrannical", ltLT = "Tyrannical", lvLV = "Tyrannical", etEE = "Tyrannical", idID = "Tyrannical", msMY = "Tyrannical", faIR = "Tyrannical", heIL = "Tyrannical", bnBD = "Tyrannical", urPK = "Tyrannical", taIN = "Tyrannical", teIN = "Tyrannical"
+    },
+    ["fortified"] = {
+        esES = "Fortificado", esMX = "Fortificado", enUS = "Fortified", deDE = "Verstärkt", frFR = "Fortifié", itIT = "Fortificato", koKR = "강화", ptBR = "Fortificado", ruRU = "Укреплённый", zhCN = "强韧", zhTW = "強韌", plPL = "Umocniony", svSE = "Befäst", noNO = "Befestet", trTR = "Güçlendirilmiş", jaJP = "要塞化", arSA = "محصن", hiIN = "किलाबंद", thTH = "เสริมกำลัง", viVN = "Củng cố", csCZ = "Opevněný",
+        nlNL = "Fortified", roRO = "Fortified", huHU = "Fortified", elGR = "Fortified", ukUA = "Fortified", daDK = "Fortified", fiFI = "Fortified", skSK = "Fortified", bgBG = "Fortified", hrHR = "Fortified", srRS = "Fortified", slSI = "Fortified", ltLT = "Fortified", lvLV = "Fortified", etEE = "Fortified", idID = "Fortified", msMY = "Fortified", faIR = "Fortified", heIL = "Fortified", bnBD = "Fortified", urPK = "Fortified", taIN = "Fortified", teIN = "Fortified"
+    },
+    ["depleted"] = {
+        esES = "Agotada", esMX = "Agotada", enUS = "Depleted", deDE = "Erschöpft", frFR = "Épuisée", itIT = "Esaurita", koKR = "소진됨", ptBR = "Esgotada", ruRU = "Просрочена", zhCN = "超时", zhTW = "超時", plPL = "Wyczerpany", svSE = "Förbrukad", noNO = "Oppbrukt", trTR = "Tükenmiş", jaJP = "時間切れ", arSA = "منتهية", hiIN = "समाप्त", thTH = "หมดเวลา", viVN = "Hết hạn", csCZ = "Vyčerpaný",
+        nlNL = "Depleted", roRO = "Depleted", huHU = "Depleted", elGR = "Depleted", ukUA = "Depleted", daDK = "Depleted", fiFI = "Depleted", skSK = "Depleted", bgBG = "Depleted", hrHR = "Depleted", srRS = "Depleted", slSI = "Depleted", ltLT = "Depleted", lvLV = "Depleted", etEE = "Depleted", idID = "Depleted", msMY = "Depleted", faIR = "Depleted", heIL = "Depleted", bnBD = "Depleted", urPK = "Depleted", taIN = "Depleted", teIN = "Depleted"
+    },
+    ["ilevel"] = {
+        esES = "Nivel de objeto",
+        esMX = "Nivel de objeto",
+        enUS = "Item Level",
+        deDE = "Gegenstandsstufe",
+        frFR = "Niveau d'objet",
+        itIT = "Livello oggetto",
+        koKR = "아이템 레벨",
+        ptBR = "Nível de Item",
+        ruRU = "Илвл",
+        zhCN = "物品等级",
+        zhTW = "物品等級",
+        plPL = "Poziom przedmiotu (ilvl)",
+        svSE = "Föremålsnivå",
+        noNO = "Gjenstandsnivå",
+        trTR = "Eşya Seviyesi",
+        jaJP = "装備レベル",
+        arSA = "مستوى العنصر",
+        hiIN = "आइटम स्तर",
+        thTH = "เวลไอเทม",
+        viVN = "Cấp độ trang bị",
+        csCZ = "Úroveň předmětů", nlNL = "Item Level", roRO = "Item Level", huHU = "Item Level", elGR = "Item Level", ukUA = "Item Level", daDK = "Item Level", fiFI = "Item Level", skSK = "Item Level", bgBG = "Item Level", hrHR = "Item Level", srRS = "Item Level", slSI = "Item Level", ltLT = "Item Level", lvLV = "Item Level", etEE = "Item Level", idID = "Item Level", msMY = "Item Level", faIR = "Item Level", heIL = "Item Level", bnBD = "Item Level", urPK = "Item Level", taIN = "Item Level", teIN = "Item Level"
+    },
+    ["bres"] = {
+        esES = "Resurrección en combate", esMX = "Resurrección en combate", enUS = "Battle resurrection", deDE = "Kampfwiederbelebung", frFR = "Résurrection en combat", itIT = "Resurrezione in combattimento", koKR = "전투 부활", ptBR = "Ressurreição em combate", ruRU = "Боевое воскрешение", zhCN = "战复", zhTW = "戰復", plPL = "Bojowe wskrzeszenie", svSE = "Stridsåterupplivning", noNO = "Kampoppstandelse", trTR = "Savaşta diriltme", jaJP = "戦闘蘇生", arSA = "إحياء أثناء القتال", hiIN = "युद्ध में पुनर्जीवन", thTH = "ชุบในการต่อสู้", viVN = "Hồi sinh trong trận", csCZ = "Oživení v boji",
+        nlNL = "Battle resurrection", roRO = "Battle resurrection", huHU = "Battle resurrection", elGR = "Battle resurrection", ukUA = "Battle resurrection", daDK = "Battle resurrection", fiFI = "Battle resurrection", skSK = "Battle resurrection", bgBG = "Battle resurrection", hrHR = "Battle resurrection", srRS = "Battle resurrection", slSI = "Battle resurrection", ltLT = "Battle resurrection", lvLV = "Battle resurrection", etEE = "Battle resurrection", idID = "Battle resurrection", msMY = "Battle resurrection", faIR = "Battle resurrection", heIL = "Battle resurrection", bnBD = "Battle resurrection", urPK = "Battle resurrection", taIN = "Battle resurrection", teIN = "Battle resurrection"
+    },
 }

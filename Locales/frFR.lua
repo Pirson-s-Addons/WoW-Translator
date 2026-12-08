@@ -169,3 +169,8 @@ L["TT_SELECT"] = "Sélectionne le lien entier pour que vous puissiez le copier a
 L["UI_RESET"] = "Valeurs par défaut"
 L["TT_RESET"] = "Remet tous les réglages dans leur état d'origine : catégories, extensions, canaux de discussion, couleur, langue cible et liste des mots ignorés."
 L["RESET_CONFIRM"] = "Remettre tous les réglages de WoW Translator à leurs valeurs par défaut ?\n\nCela vide aussi votre liste de mots ignorés. L'interface sera rechargée."
+
+L["UI_AUTOCOMPLETE"] = " Compléter en anglais pendant la saisie"
+L["TT_AUTOCOMPLETE"] = "Quand tu tapes ; et quelques lettres dans la zone de discussion (;merci), une liste de termes et de phrases de ta langue cible apparaît avec leur version anglaise. Tab écrit l'anglaise, les flèches en choisissent une autre, ou clique dessus. Rien n'est envoyé : c'est toi qui appuies sur Entrée."
+L["AC_HEADER"] = "Résultats pour %s"
+L["AC_HINT"] = "Tab : écrire en anglais"
