@@ -1,6 +1,6 @@
-## Interface: 16001
+## Interface: 16001, 16002
 ## Author: Pirson
-## Version: 2.20
+## Version: 2.21
 ## IconTexture: Interface\AddOns\WoWTranslator\img\logo_wt
 ## Title: |cffd597ffWoW Translator|r
 
@@ -102,16 +102,16 @@ Core\Compat.lua
 Libs\LibStub\LibStub.lua
 Libs\LibBabble-3.0\LibBabble-3.0.lua
 Libs\LibBabble-SubZone-3.0\LibBabble-SubZone-3.0.lua
-Libs\LibBabble-SubZone-3.0\LibBabble-SubZone-3.0_esES.lua
-Libs\LibBabble-SubZone-3.0\LibBabble-SubZone-3.0_esMX.lua
-Libs\LibBabble-SubZone-3.0\LibBabble-SubZone-3.0_deDE.lua
-Libs\LibBabble-SubZone-3.0\LibBabble-SubZone-3.0_frFR.lua
-Libs\LibBabble-SubZone-3.0\LibBabble-SubZone-3.0_itIT.lua
-Libs\LibBabble-SubZone-3.0\LibBabble-SubZone-3.0_koKR.lua
-Libs\LibBabble-SubZone-3.0\LibBabble-SubZone-3.0_ptBR.lua
-Libs\LibBabble-SubZone-3.0\LibBabble-SubZone-3.0_ruRU.lua
-Libs\LibBabble-SubZone-3.0\LibBabble-SubZone-3.0_zhCN.lua
-Libs\LibBabble-SubZone-3.0\LibBabble-SubZone-3.0_zhTW.lua
+Libs\LibBabble-SubZone-3.0\LibBabble-SubZone-3.0_esES.lua [AllowLoadTextLocale esES]
+Libs\LibBabble-SubZone-3.0\LibBabble-SubZone-3.0_esMX.lua [AllowLoadTextLocale esMX]
+Libs\LibBabble-SubZone-3.0\LibBabble-SubZone-3.0_deDE.lua [AllowLoadTextLocale deDE]
+Libs\LibBabble-SubZone-3.0\LibBabble-SubZone-3.0_frFR.lua [AllowLoadTextLocale frFR]
+Libs\LibBabble-SubZone-3.0\LibBabble-SubZone-3.0_itIT.lua [AllowLoadTextLocale itIT]
+Libs\LibBabble-SubZone-3.0\LibBabble-SubZone-3.0_koKR.lua [AllowLoadTextLocale koKR]
+Libs\LibBabble-SubZone-3.0\LibBabble-SubZone-3.0_ptBR.lua [AllowLoadTextLocale ptBR]
+Libs\LibBabble-SubZone-3.0\LibBabble-SubZone-3.0_ruRU.lua [AllowLoadTextLocale ruRU]
+Libs\LibBabble-SubZone-3.0\LibBabble-SubZone-3.0_zhCN.lua [AllowLoadTextLocale zhCN]
+Libs\LibBabble-SubZone-3.0\LibBabble-SubZone-3.0_zhTW.lua [AllowLoadTextLocale zhTW]
 Libs\LibBabble-Race-3.0\LibBabble-Race-3.0.lua
 Libs\LibBabble-ItemSet-3.0\LibBabble-ItemSet-3.0.lua
 Libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
@@ -123,25 +123,25 @@ Core\Util.lua
 
 # Idiomas (enUS define todas las claves; el resto sobrescribe)
 Locales\enUS.lua
-Locales\esES.lua
-Locales\deDE.lua
-Locales\frFR.lua
-Locales\itIT.lua
-Locales\ptBR.lua
-Locales\ruRU.lua
-Locales\koKR.lua
-Locales\zhCN.lua
-Locales\zhTW.lua
-Locales\plPL.lua
-Locales\svSE.lua
-Locales\noNO.lua
-Locales\trTR.lua
-Locales\jaJP.lua
-Locales\arSA.lua
-Locales\hiIN.lua
-Locales\thTH.lua
-Locales\viVN.lua
-Locales\csCZ.lua
+Locales\esES.lua [AllowLoadTextLocale esES, esMX]
+Locales\deDE.lua [AllowLoadTextLocale deDE]
+Locales\frFR.lua [AllowLoadTextLocale frFR]
+Locales\itIT.lua [AllowLoadTextLocale itIT]
+Locales\ptBR.lua [AllowLoadTextLocale ptBR]
+Locales\ruRU.lua [AllowLoadTextLocale ruRU]
+Locales\koKR.lua [AllowLoadTextLocale koKR]
+Locales\zhCN.lua [AllowLoadTextLocale zhCN]
+Locales\zhTW.lua [AllowLoadTextLocale zhTW]
+Locales\plPL.lua [AllowLoadTextLocale plPL]
+Locales\svSE.lua [AllowLoadTextLocale svSE]
+Locales\noNO.lua [AllowLoadTextLocale noNO]
+Locales\trTR.lua [AllowLoadTextLocale trTR]
+Locales\jaJP.lua [AllowLoadTextLocale jaJP]
+Locales\arSA.lua [AllowLoadTextLocale arSA]
+Locales\hiIN.lua [AllowLoadTextLocale hiIN]
+Locales\thTH.lua [AllowLoadTextLocale thTH]
+Locales\viVN.lua [AllowLoadTextLocale viVN]
+Locales\csCZ.lua [AllowLoadTextLocale csCZ]
 
 # Diccionarios
 Data\Clases.lua
