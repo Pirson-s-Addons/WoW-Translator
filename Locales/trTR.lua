@@ -116,6 +116,7 @@ L["QT_MINIMAP_TT"] = "|cffd597ffWoW Translator|r\n|cffffffffTıkla:|r Ayarları 
 
 -- Mensaje en ingles (/wt en) / Palabras ignoradas
 L["HELP_OUT_MSG"] = "İngilizce bir mesaj yaz."
+L["HELP_ALIAS_MSG"] = "/wt ile aynı, başka bir eklenti de onu kullanıyorsa."
 L["OUT_USAGE"] = "Kullanım: /wt en <metin>"
 L["IGN_TITLE"] = "Yok Sayılan Kelimeler"
 L["IGN_DESC"] = "Bu listedeki kelimeler asla çevrilmez. Sıradan kelimelerle çakışan kısa kısaltmalar için kullanışlıdır."

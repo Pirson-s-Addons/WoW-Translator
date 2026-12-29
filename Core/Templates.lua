@@ -236,7 +236,7 @@ local function Read(text)
                 m.diff = value
             elseif kind == "mats" then
                 m.mats[value] = true
-            elseif kind ~= "fill" then
+            elseif kind ~= "fill" and kind ~= "more" then -- "more" o "spot" sin número no dicen cuántos
                 m[kind] = value
                 m.pos[kind] = m.pos[kind] or i
             end

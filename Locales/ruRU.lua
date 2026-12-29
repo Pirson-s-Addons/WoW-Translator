@@ -115,6 +115,7 @@ L["QT_MINIMAP_TT"] = "|cffd597ffWoW Translator|r\n|cffffffffЛКМ:|r Откры
 
 -- Mensaje en ingles (/wt en) / Palabras ignoradas
 L["HELP_OUT_MSG"] = "Составить сообщение на английском."
+L["HELP_ALIAS_MSG"] = "То же, что /wt, если его использует и другой аддон."
 L["OUT_USAGE"] = "Использование: /wt en <текст>"
 L["IGN_TITLE"] = "Игнорируемые слова"
 L["IGN_DESC"] = "Слова из этого списка никогда не переводятся. Полезно для коротких сокращений, совпадающих с обычными словами."

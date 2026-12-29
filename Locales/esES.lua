@@ -118,6 +118,7 @@ L["QT_MINIMAP_TT"] =
 
 -- Mensaje en ingles (/wt en) / Palabras ignoradas
 L["HELP_OUT_MSG"] = "Redacta un mensaje en inglés."
+L["HELP_ALIAS_MSG"] = "Igual que /wt, por si otro addon también lo usa."
 L["OUT_USAGE"] = "Uso: /wt en <texto>"
 L["IGN_TITLE"] = "Palabras Ignoradas"
 L["IGN_DESC"] = "Las palabras de esta lista no se traducen nunca. Útil para acrónimos cortos que chocan con palabras corrientes."

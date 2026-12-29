@@ -95,6 +95,7 @@ local function ShowHelp()
     print(GOLD .. "/wt test|r - " .. WHITE .. L["HELP_TEST_MSG"] .. "|r")
     print(GOLD .. "/wt search <word>|r - " .. WHITE .. L["HELP_SEARCH_MSG"] .. "|r")
     print(GOLD .. "/wt en <text>|r - " .. WHITE .. L["HELP_OUT_MSG"] .. "|r")
+    print(GOLD .. "/wtr, /wowtranslator|r - " .. WHITE .. L["HELP_ALIAS_MSG"] .. "|r")
 end
 
 local function SetEnabled(enabled)

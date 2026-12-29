@@ -115,6 +115,7 @@ L["QT_MINIMAP_TT"] = "|cffd597ffWoW Translator|r\n|cffffffffクリック:|r 設�
 
 -- Mensaje en ingles (/wt en) / Palabras ignoradas
 L["HELP_OUT_MSG"] = "英語でメッセージを作成します。"
+L["HELP_ALIAS_MSG"] = "/wt と同じです。他のアドオンも /wt を使う場合にどうぞ。"
 L["OUT_USAGE"] = "使い方: /wt en <文章>"
 L["IGN_TITLE"] = "無視する単語"
 L["IGN_DESC"] = "このリストの単語は翻訳されません。一般的な単語と衝突する短い略語に便利です。"

@@ -55,6 +55,7 @@ function addonTable.CreateAboutUI(panelTitle)
         { cmd = "/wt test",          desc = L["HELP_TEST_MSG"] },
         { cmd = "/wt search <word>", desc = L["HELP_SEARCH_MSG"] },
         { cmd = "/wt en <text>",     desc = L["HELP_OUT_MSG"] },
+        { cmd = "/wtr, /wowtranslator", desc = L["HELP_ALIAS_MSG"] },
     }
 
     for _, entry in ipairs(commands) do

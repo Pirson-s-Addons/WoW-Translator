@@ -116,6 +116,7 @@ L["QT_MINIMAP_TT"] = "|cffd597ffWoW Translator|r\n|cffffffffคลิก:|r เ�
 
 -- Mensaje en ingles (/wt en) / Palabras ignoradas
 L["HELP_OUT_MSG"] = "เขียนข้อความเป็นภาษาอังกฤษ"
+L["HELP_ALIAS_MSG"] = "เหมือน /wt เผื่อแอดออนอื่นใช้คำสั่งนี้ด้วย"
 L["OUT_USAGE"] = "วิธีใช้: /wt en <ข้อความ>"
 L["IGN_TITLE"] = "คำที่ไม่แปล"
 L["IGN_DESC"] = "คำในรายการนี้จะไม่ถูกแปล เหมาะกับตัวย่อสั้น ๆ ที่ชนกับคำทั่วไป"

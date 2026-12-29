@@ -116,6 +116,7 @@ L["QT_MINIMAP_TT"] = "|cffd597ffWoW Translator|r\n|cffffffffक्लिक क�
 
 -- Mensaje en ingles (/wt en) / Palabras ignoradas
 L["HELP_OUT_MSG"] = "अंग्रेज़ी में संदेश लिखें।"
+L["HELP_ALIAS_MSG"] = "/wt जैसा ही, अगर कोई दूसरा ऐडऑन भी इसे इस्तेमाल करे।"
 L["OUT_USAGE"] = "उपयोग: /wt en <पाठ>"
 L["IGN_TITLE"] = "अनदेखे शब्द"
 L["IGN_DESC"] = "इस सूची के शब्दों का अनुवाद कभी नहीं होता। सामान्य शब्दों से टकराने वाले छोटे संक्षेपों के लिए उपयोगी।"

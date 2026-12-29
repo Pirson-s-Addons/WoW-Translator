@@ -117,6 +117,7 @@ L["QT_MINIMAP_TT"] = "|cffd597ffWoW Translator|r\n|cffffffffKliknutí:|r Otevř�
 
 -- Mensaje en ingles (/wt en) / Palabras ignoradas
 L["HELP_OUT_MSG"] = "Napiš zprávu anglicky."
+L["HELP_ALIAS_MSG"] = "Stejné jako /wt, kdyby ho používal i jiný doplněk."
 L["OUT_USAGE"] = "Použití: /wt en <text>"
 L["IGN_TITLE"] = "Ignorovaná slova"
 L["IGN_DESC"] = "Slova v tomto seznamu se nikdy nepřekládají. Hodí se pro krátké zkratky, které kolidují s běžnými slovy."

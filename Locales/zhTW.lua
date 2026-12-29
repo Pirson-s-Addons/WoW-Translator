@@ -115,6 +115,7 @@ L["QT_MINIMAP_TT"] = "|cffd597ffWoW Translator|r\n|cffffffff點擊:|r 打開設�
 
 -- Mensaje en ingles (/wt en) / Palabras ignoradas
 L["HELP_OUT_MSG"] = "用英文撰寫訊息。"
+L["HELP_ALIAS_MSG"] = "與 /wt 相同，以防其他插件也使用它。"
 L["OUT_USAGE"] = "用法：/wt en <文字>"
 L["IGN_TITLE"] = "忽略的詞語"
 L["IGN_DESC"] = "此清單中的詞語永遠不會被翻譯。適用於與常用詞衝突的短縮寫。"

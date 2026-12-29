@@ -116,6 +116,7 @@ L["QT_MINIMAP_TT"] = "|cffd597ffمترجم WoW|r\n|cffffffffانقر:|r فتح �
 
 -- Mensaje en ingles (/wt en) / Palabras ignoradas
 L["HELP_OUT_MSG"] = "اكتب رسالة بالإنجليزية."
+L["HELP_ALIAS_MSG"] = "مثل /wt، إذا كانت إضافة أخرى تستخدمه أيضًا."
 L["OUT_USAGE"] = "الاستخدام: /wt en <نص>"
 L["IGN_TITLE"] = "الكلمات المتجاهلة"
 L["IGN_DESC"] = "لا تتم ترجمة الكلمات في هذه القائمة أبدًا. مفيد للاختصارات القصيرة التي تتعارض مع الكلمات العادية."

@@ -112,6 +112,7 @@ L["QT_MINIMAP_TT"] = "|cffd597ffWoW Translator|r\n|cffffffffKlikk:|r Åpne innst
 
 -- Mensaje en ingles (/wt en) / Palabras ignoradas
 L["HELP_OUT_MSG"] = "Skriv en melding på engelsk."
+L["HELP_ALIAS_MSG"] = "Samme som /wt, hvis et annet tillegg også bruker det."
 L["OUT_USAGE"] = "Bruk: /wt en <tekst>"
 L["IGN_TITLE"] = "Ignorerte ord"
 L["IGN_DESC"] = "Ord på denne listen blir aldri oversatt. Nyttig for korte forkortelser som kolliderer med vanlige ord."
