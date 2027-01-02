@@ -117,6 +117,7 @@ L["QT_MINIMAP_TT"] = "|cffd597ffWoW Translator|r\n|cffffffff点击:|r 打开设�
 L["HELP_OUT_MSG"] = "用英文撰写消息。"
 L["HELP_ALIAS_MSG"] = "与 /wt 相同，以防其他插件也使用它。"
 L["OUT_USAGE"] = "用法：/wt en <文本>"
+L["OUT_PARTIAL"] = "只翻译了行话，发送前请检查其余部分。"
 L["IGN_TITLE"] = "忽略的词语"
 L["IGN_DESC"] = "此列表中的词语永远不会被翻译。适用于与常用词冲突的短缩写。"
 L["IGN_ADD"] = "添加"

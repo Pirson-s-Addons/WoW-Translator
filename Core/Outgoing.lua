@@ -14,9 +14,10 @@ addonTable = addonTable or WoWTranslatorNS -- clientes < 3.0 no pasan argumentos
 local MasterDict = addonTable.MasterDict
 local MultiWordPatterns = addonTable.MultiWordPatterns
 
-local ipairs, pairs = ipairs, pairs
+local ipairs, pairs, type = ipairs, pairs, type
 local string_find, string_gmatch, string_gsub, string_lower, string_match =
     string.find, string.gmatch, string.gsub, string.lower, string.match
+local string_byte, string_char, string_sub = string.byte, string.char, string.sub
 local table_sort = table.sort
 
 -- Aquí el texto de entrada está en el idioma destino, así que viene lleno de
@@ -76,58 +77,6 @@ local function Build()
     builtVersion = addonTable.dictVersion
 end
 
-function addonTable.TranslateOutgoing(text)
-    if builtVersion ~= addonTable.dictVersion then Build() end
-
-    local changed = false
-    -- Un enlace con el nombre cambiado no se puede enviar.
-    local links = {}
-    text = addonTable.HideLinks(text, links)
-    local textLower = string_lower(text)
-    local seen = {}
-
-    for word in string_gmatch(textLower, WORD) do
-        local bucket = ReverseByFirst[word]
-        if bucket and not seen[word] then
-            seen[word] = true
-            for _, phrase in ipairs(bucket) do
-                if string_find(textLower, phrase, 1, true) then
-                    local source = ReverseDict[phrase]
-                    local replaced
-                    text, replaced = string_gsub(text, addonTable.CaseInsensitivePattern(phrase),
-                        function() return source end)
-                    if replaced > 0 then
-                        changed = true
-                        textLower = string_lower(text)
-                    end
-                end
-            end
-        end
-    end
-
-    text = string_gsub(text, "(" .. WORD .. ")", function(word)
-        local source = ReverseDict[string_lower(word)]
-        if not source then return word end
-        changed = true
-        return source
-    end)
-
-    return addonTable.RestoreLinks(text, links), changed
-end
-
--- ==========================================
--- SUGERENCIAS AL ESCRIBIR (Modules/Autocomplete.lua)
--- ==========================================
--- ";gra" en la caja del chat: términos y frases del idioma destino que casan con
--- la consulta, cada uno con lo que se escribe en inglés. Las frases salen de
--- Data/Plantillas (las que no tienen huecos) y los términos del índice inverso.
-
-local string_byte, string_char, string_sub = string.byte, string.char, string.sub
-local type = type
-
-local Suggestions = {}
-local suggestVersion, suggestLocale
-
 -- string.lower solo baja ASCII: aquí también las latinas con tilde y el cirílico,
 -- para que ";грац" case con "Грац..." y ";éch" con "Échange".
 local function Fold(s)
@@ -142,6 +91,119 @@ local function Fold(s)
 end
 addonTable.FoldCase = Fold
 
+-- ------------------------------------------
+-- FRASES COMPLETAS
+-- ------------------------------------------
+-- Las de Data/Plantillas sin huecos, del idioma destino al inglés: fn(frase, inglés).
+local EXTRA_PHRASES = { LFG = true, LF_GUILD = true, GUILD_RECRUIT_ANY = true }
+
+local function EachPhrase(fn)
+    local target = WoWTranslatorDB.targetLocale or "esES"
+    local all = addonTable.Plantillas or {}
+    local EN = all.enUS
+    local P = all[target] or (target == "esMX" and all.esES)
+    if not (EN and P) or P == EN then return end
+    local keys = {}
+    for k, v in pairs(EN) do
+        if type(v) == "string" and (string_find(k, "^F_") or string_find(k, "^S_") or EXTRA_PHRASES[k])
+            and not string_find(v, "{", 1, true) and type(P[k]) == "string" then
+            keys[#keys + 1] = k
+        end
+    end
+    table_sort(keys)
+    for _, k in ipairs(keys) do fn(P[k], EN[k]) end
+end
+
+local PLAIN = {}
+for base, list in pairs({ a = "àáâãäåąă", c = "çćč", d = "ď", e = "èéêëęě", g = "ğ", i = "ìíîïı", l = "ł",
+    n = "ñńň", o = "òóôõöő", r = "ř", s = "śšş", t = "ť", u = "ùúûüůű", y = "ýÿ", z = "źżž" }) do
+    for char in string_gmatch(list, "[\194-\197][\128-\191]") do PLAIN[char] = base end
+end
+local SIGNS = { "¿", "¡", "？", "！", "。", "，", "、", "؟", "،", "।" }
+
+-- Para comparar frases: solo las letras, porque en el chat casi nadie pone
+-- tildes ni signos ("me invitais a la hermandad").
+local function PhraseKey(s)
+    s = Fold(s)
+    for _, sign in ipairs(SIGNS) do s = string_gsub(s, sign, "") end
+    s = string_gsub(s, "[%p%s]", "")
+    return (string_gsub(s, "[\194-\197][\128-\191]", PLAIN))
+end
+
+local function WholePhrase(text)
+    local key, found = PhraseKey(text), nil
+    if key == "" then return end
+    EachPhrase(function(phrase, english)
+        if not found and PhraseKey(phrase) == key then found = english end
+    end)
+    return found
+end
+
+-- Devuelve el texto, si ha cambiado algo y si han quedado palabras sin traducir.
+function addonTable.TranslateOutgoing(text)
+    local whole = WholePhrase(text)
+    if whole then return whole, true, false end
+
+    if builtVersion ~= addonTable.dictVersion then Build() end
+
+    local changed = false
+    -- Un enlace con el nombre cambiado no se puede enviar.
+    local links = {}
+    local original = text
+    text = addonTable.HideLinks(text, links)
+    text = string_gsub(text, "\194[\161\191]", "") -- ¡ y ¿: sobran en inglés, y WORD los pega a la palabra
+    local textLower = string_lower(text)
+    local seen = {}
+    local english = {} -- palabras inglesas que ya ha puesto el paso de frases
+
+    for word in string_gmatch(textLower, WORD) do
+        local bucket = ReverseByFirst[word]
+        if bucket and not seen[word] then
+            seen[word] = true
+            for _, phrase in ipairs(bucket) do
+                if string_find(textLower, phrase, 1, true) then
+                    local source = ReverseDict[phrase]
+                    local replaced
+                    text, replaced = string_gsub(text, addonTable.CaseInsensitivePattern(phrase),
+                        function() return source end)
+                    if replaced > 0 then
+                        changed = true
+                        textLower = string_lower(text)
+                        for w in string_gmatch(string_lower(source), WORD) do english[w] = true end
+                    end
+                end
+            end
+        end
+    end
+
+    local partial = false
+    text = string_gsub(text, "(" .. WORD .. ")", function(word)
+        local lower = string_lower(word)
+        local source = ReverseDict[lower]
+        if not source then
+            -- La jerga ya escrita en inglés ("icc") y los números valen como están.
+            if not (english[lower] or MasterDict[lower] or string_find(word, "%d")) then partial = true end
+            return word
+        end
+        changed = true
+        return source
+    end)
+
+    if not changed then return original, false, partial end
+    return addonTable.RestoreLinks(text, links), true, partial
+end
+
+-- ==========================================
+-- SUGERENCIAS AL ESCRIBIR (Modules/Autocomplete.lua)
+-- ==========================================
+-- ";gra" en la caja del chat: términos y frases del idioma destino que casan con
+-- la consulta, cada uno con lo que se escribe en inglés. Las frases salen de
+-- Data/Plantillas (las que no tienen huecos) y los términos del índice inverso.
+
+
+local Suggestions = {}
+local suggestVersion, suggestLocale
+
 local function BuildSuggestions(target)
     if builtVersion ~= addonTable.dictVersion then Build() end
     wipe(Suggestions)
@@ -154,20 +216,7 @@ local function BuildSuggestions(target)
     end
 
     -- Frases primero: a igualdad de texto gana la frase sobre la palabra suelta.
-    local all = addonTable.Plantillas or {}
-    local EN = all.enUS
-    local P = all[target] or (target == "esMX" and all.esES)
-    if EN and P and P ~= EN then
-        local keys = {}
-        for k, v in pairs(EN) do
-            if type(v) == "string" and (string_find(k, "^F_") or string_find(k, "^S_") or k == "LFG")
-                and not string_find(v, "{", 1, true) and type(P[k]) == "string" then
-                keys[#keys + 1] = k
-            end
-        end
-        table_sort(keys)
-        for _, k in ipairs(keys) do add(P[k], EN[k]) end
-    end
+    EachPhrase(add)
 
     local words = {}
     for key in pairs(ReverseDict) do words[#words + 1] = key end

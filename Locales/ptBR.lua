@@ -117,6 +117,7 @@ L["QT_MINIMAP_TT"] = "|cffd597ffWoW Translator|r\n|cffffffffClique:|r Abrir Conf
 L["HELP_OUT_MSG"] = "Escreva uma mensagem em inglês."
 L["HELP_ALIAS_MSG"] = "Igual a /wt, caso outro addon também o use."
 L["OUT_USAGE"] = "Uso: /wt en <texto>"
+L["OUT_PARTIAL"] = "Só as gírias foram traduzidas: confira o resto antes de enviar."
 L["IGN_TITLE"] = "Palavras ignoradas"
 L["IGN_DESC"] = "As palavras desta lista nunca são traduzidas. Útil para siglas curtas que colidem com palavras comuns."
 L["IGN_ADD"] = "Adicionar"

@@ -117,6 +117,7 @@ L["QT_MINIMAP_TT"] = "|cffd597ffWoW Translator|r\n|cffffffffKliknij:|r Otwórz u
 L["HELP_OUT_MSG"] = "Napisz wiadomość po angielsku."
 L["HELP_ALIAS_MSG"] = "To samo co /wt, gdyby inny dodatek też go używał."
 L["OUT_USAGE"] = "Użycie: /wt en <tekst>"
+L["OUT_PARTIAL"] = "Przetłumaczono tylko slang: sprawdź resztę przed wysłaniem."
 L["IGN_TITLE"] = "Ignorowane słowa"
 L["IGN_DESC"] = "Słowa z tej listy nigdy nie są tłumaczone. Przydatne dla krótkich skrótów kolidujących ze zwykłymi słowami."
 L["IGN_ADD"] = "Dodaj"

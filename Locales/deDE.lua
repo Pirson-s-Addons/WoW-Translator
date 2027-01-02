@@ -117,6 +117,7 @@ L["QT_MINIMAP_TT"] =
 L["HELP_OUT_MSG"] = "Eine Nachricht auf Englisch verfassen."
 L["HELP_ALIAS_MSG"] = "Wie /wt, falls ein anderes Addon es auch benutzt."
 L["OUT_USAGE"] = "Verwendung: /wt en <Text>"
+L["OUT_PARTIAL"] = "Nur der Jargon wurde übersetzt: Prüfe den Rest vor dem Senden."
 L["IGN_TITLE"] = "Ignorierte Wörter"
 L["IGN_DESC"] = "Wörter auf dieser Liste werden nie übersetzt. Nützlich für kurze Abkürzungen, die mit gewöhnlichen Wörtern kollidieren."
 L["IGN_ADD"] = "Hinzufügen"

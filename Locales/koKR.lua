@@ -117,6 +117,7 @@ L["QT_MINIMAP_TT"] = "|cffd597ffWoW Translator|r\n|cffffffff좌클릭:|r 설정 
 L["HELP_OUT_MSG"] = "영어로 메시지를 작성합니다."
 L["HELP_ALIAS_MSG"] = "/wt와 같습니다. 다른 애드온도 /wt를 쓸 때 사용하세요."
 L["OUT_USAGE"] = "사용법: /wt en <문장>"
+L["OUT_PARTIAL"] = "용어만 번역했습니다. 보내기 전에 나머지를 확인하세요."
 L["IGN_TITLE"] = "무시할 단어"
 L["IGN_DESC"] = "이 목록의 단어는 절대 번역되지 않습니다. 일반 단어와 겹치는 짧은 약어에 유용합니다."
 L["IGN_ADD"] = "추가"

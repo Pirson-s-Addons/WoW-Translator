@@ -118,6 +118,7 @@ L["QT_MINIMAP_TT"] = "|cffd597ffWoW Translator|r\n|cffffffffClick:|r Mở Cài �
 L["HELP_OUT_MSG"] = "Soạn tin nhắn bằng tiếng Anh."
 L["HELP_ALIAS_MSG"] = "Giống /wt, phòng khi addon khác cũng dùng lệnh này."
 L["OUT_USAGE"] = "Cách dùng: /wt en <văn bản>"
+L["OUT_PARTIAL"] = "Chỉ dịch tiếng lóng: hãy kiểm tra phần còn lại trước khi gửi."
 L["IGN_TITLE"] = "Từ bị bỏ qua"
 L["IGN_DESC"] = "Các từ trong danh sách này không bao giờ được dịch. Hữu ích cho các từ viết tắt ngắn trùng với từ thông thường."
 L["IGN_ADD"] = "Thêm"

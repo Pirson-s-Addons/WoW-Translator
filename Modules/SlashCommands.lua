@@ -53,7 +53,7 @@ local function Compose(term)
         return
     end
 
-    local out, changed = addonTable.TranslateOutgoing(term)
+    local out, changed, partial = addonTable.TranslateOutgoing(term)
     -- Devolver el texto tal cual, en silencio, parece un fallo del addon. El caso
     -- típico es tener el inglés como idioma destino: entonces el diccionario no
     -- contiene ninguna palabra del idioma del jugador y no hay nada que invertir.
@@ -63,6 +63,7 @@ local function Compose(term)
     end
 
     print(PREFIX .. WHITE .. term .. "|r " .. GOLD .. "->|r " .. WHITE .. out .. "|r")
+    if partial then print(PREFIX .. GOLD .. L["OUT_PARTIAL"] .. "|r") end
 
     -- Se deja ESCRITO en la caja de chat, no se envía: el jugador revisa y pulsa
     -- Intro. El addon nunca habla por él.

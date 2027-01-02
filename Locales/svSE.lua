@@ -115,6 +115,7 @@ L["QT_MINIMAP_TT"] = "|cffd597ffWoW Translator|r\n|cffffffffKlicka:|r Öppna ins
 L["HELP_OUT_MSG"] = "Skriv ett meddelande på engelska."
 L["HELP_ALIAS_MSG"] = "Samma som /wt, om ett annat tillägg också använder det."
 L["OUT_USAGE"] = "Användning: /wt en <text>"
+L["OUT_PARTIAL"] = "Bara slangen översattes: kontrollera resten innan du skickar."
 L["IGN_TITLE"] = "Ignorerade ord"
 L["IGN_DESC"] = "Ord i den här listan översätts aldrig. Praktiskt för korta förkortningar som krockar med vanliga ord."
 L["IGN_ADD"] = "Lägg till"
